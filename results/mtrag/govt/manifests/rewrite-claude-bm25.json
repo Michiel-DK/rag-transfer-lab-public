@@ -1,0 +1,59 @@
+{
+ "corpus": "mtrag/govt",
+ "created_utc": "2026-11-17T18:39:58+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "rewrite-claude-bm25",
+  "params": {
+   "queries": "rewrite-claude",
+   "retriever": "bm25",
+   "retriever_params": {},
+   "rewrites_sha256": "b05476b7f138dc6c2e689eace5b610952f25ddcd3b2d3bfe5aca3c5a7fbd3ecf"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "rewrite-claude",
+  "retriever": "bm25",
+  "rewrites_sha256": "b05476b7f138dc6c2e689eace5b610952f25ddcd3b2d3bfe5aca3c5a7fbd3ecf"
+ },
+ "means": {
+  "ndcg@10": 0.2954370745109354,
+  "recall@10": 0.38225538971807627,
+  "recall@5": 0.2865671641791045,
+  "recall@50": 0.5495854063018242
+ },
+ "method": "turns",
+ "n_queries": 201,
+ "name": "rewrite-claude-bm25",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "rewrite-claude-bm25.md"
+ },
+ "repo": {
+  "commit": "3f8a70038419a0ddf970af636a6276d1f4f7b549",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "rewrite-claude-bm25.json",
+ "scores_sha256": "f3e2eacd7104028fef301930135a01e32511de1300d60e9a454bf92243950d21",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

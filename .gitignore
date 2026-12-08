@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# Derived embedding cache, content-addressed, regenerates from source. Committed result
+# snapshots (JSON) under results/<corpus>/ are NOT ignored.
+results/*/emb/
+results/*/*/emb/
+results/**/emb/
+
+# OS
+.DS_Store
+
+# Internal dev harness (private): a pinned local clone at harness/ plus the .claude/ links into it.
+harness/
+.claude/workflows/
+.claude/agents/
+.claude/worktrees/

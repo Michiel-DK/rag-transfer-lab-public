@@ -1,0 +1,60 @@
+{
+ "corpus": "wixqa/expertwritten",
+ "created_utc": "2026-11-17T17:09:10+00:00",
+ "describe": {
+  "class": "Rrf",
+  "name": "rrf",
+  "params": {
+   "depth": 1000,
+   "k": 60,
+   "model": "sentence-transformers/all-MiniLM-L6-v2",
+   "parts": [
+    "dense",
+    "bm25"
+   ]
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "depth": 1000,
+  "k": 60,
+  "model": "sentence-transformers/all-MiniLM-L6-v2"
+ },
+ "means": {
+  "ndcg@10": 0.5552691754538646,
+  "recall@10": 0.75,
+  "recall@50": 0.925
+ },
+ "method": "rrf",
+ "n_queries": 200,
+ "name": "rrf",
+ "prediction": {
+  "commit": "161f3b7e1db761bead08f2200fa53f68b1e7805f",
+  "file": "rrf.md"
+ },
+ "repo": {
+  "commit": "ef9c0973ef87050df1802da28c558177a3562215",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "rrf.json",
+ "scores_sha256": "8a55c9597595223f47b6b83fa8549f21837af9706fd363328c9076a269d459d2",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

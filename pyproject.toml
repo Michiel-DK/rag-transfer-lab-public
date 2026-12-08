@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragexp"
+version = "0.1.0"
+description = "rag-retrieval-lab's methods and ruler, run on second corpora (one loader each), predictions written down first."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Michiel De Koninck" }]
+requires-python = ">=3.12"  # the only version the local venv runs
+dependencies = [
+    "numpy>=1.24",
+    "sentence-transformers>=2.2",
+    "torch<2.15",  # 2.15.0 aborts on Apple-GPU (MPS) encode on macOS 14; 2.14.1 passes the gate (rag-retrieval-lab pin)
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.3",
+]
+
+[project.scripts]
+ragexp = "ragexp.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+packages = ["ragexp"]

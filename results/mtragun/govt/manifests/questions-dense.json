@@ -1,0 +1,60 @@
+{
+ "corpus": "mtragun/govt",
+ "created_utc": "2026-11-17T19:03:45+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "questions-dense",
+  "params": {
+   "queries": "questions",
+   "retriever": "dense",
+   "retriever_params": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2"
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "questions",
+  "retriever": "dense",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.25330466947002456,
+  "recall@10": 0.35968253968253966,
+  "recall@5": 0.23841269841269838,
+  "recall@50": 0.5847619047619047
+ },
+ "method": "turns",
+ "n_queries": 105,
+ "name": "questions-dense",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "questions-dense.md"
+ },
+ "repo": {
+  "commit": "e10ba3c3e98d5226cae80140dc95fc340f97696c",
+  "dirty": true
+ },
+ "schema": 1,
+ "scores_file": "questions-dense.json",
+ "scores_sha256": "1634f5507f8edcaef8e6015a6f0640a9194c4a79f580cb442b9b3234d36a31e0",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

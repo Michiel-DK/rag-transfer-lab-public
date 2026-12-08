@@ -1,0 +1,3 @@
+# Package + dev extra, editable. Dependency pins live in pyproject.toml (copied from rag-retrieval-lab, `datasets` dropped:
+# the loaders fetch and sha-check their own files).
+-e .[dev]

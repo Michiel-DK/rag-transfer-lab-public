@@ -1,0 +1,61 @@
+{
+ "corpus": "fiqa",
+ "created_utc": "2026-11-17T22:47:00+00:00",
+ "describe": {
+  "class": "DenseHyde",
+  "name": "hyde",
+  "params": {
+   "generations": "rewrite/generations.json",
+   "model": "sentence-transformers/all-MiniLM-L6-v2",
+   "sha256": "cecf4b1c149f5495b21b237463cf98b74ee0dfff98146b02e4d5037ca4d4fc5e"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10,
+   1000
+  ],
+  "recall_ks": [
+   10,
+   50,
+   100,
+   1000
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "sha256": "cecf4b1c149f5495b21b237463cf98b74ee0dfff98146b02e4d5037ca4d4fc5e"
+ },
+ "means": {
+  "ndcg@10": 0.40381894005767144,
+  "ndcg@1000": 0.5051621461225171,
+  "recall@10": 0.4853248217831551,
+  "recall@100": 0.7435917691704729,
+  "recall@1000": 0.9269915698156438,
+  "recall@50": 0.6714548568715235
+ },
+ "method": "dense-hyde",
+ "n_queries": 648,
+ "name": "hyde",
+ "prediction": {
+  "commit": "7597c32bbc6c1bfdf7fce3b0389f56015001b08c",
+  "file": "hyde.md"
+ },
+ "repo": {
+  "commit": "cb111c1df486e438469d2671f472287c7d440bcf",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "hyde.json",
+ "scores_sha256": "f4f4760788c6bac7ee88c7bb1c598f9a8d69dd87f288a879843c91ce42488fb3",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

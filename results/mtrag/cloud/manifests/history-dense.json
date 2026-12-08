@@ -1,0 +1,60 @@
+{
+ "corpus": "mtrag/cloud",
+ "created_utc": "2026-11-17T18:41:40+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "history-dense",
+  "params": {
+   "queries": "history",
+   "retriever": "dense",
+   "retriever_params": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2"
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "history",
+  "retriever": "dense",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.16931208107509746,
+  "recall@10": 0.23277608915906786,
+  "recall@5": 0.1508611955420466,
+  "recall@50": 0.3783687943262411
+ },
+ "method": "turns",
+ "n_queries": 188,
+ "name": "history-dense",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "history-dense.md"
+ },
+ "repo": {
+  "commit": "3f8a70038419a0ddf970af636a6276d1f4f7b549",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "history-dense.json",
+ "scores_sha256": "091eb242fc4adad71ffeb79039480ae1dd52d7c67bee6282d8cc4e7aff4962b1",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

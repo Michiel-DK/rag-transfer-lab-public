@@ -1,0 +1,48 @@
+{
+ "corpus": "wixqa/simulated",
+ "created_utc": "2026-11-17T17:10:27+00:00",
+ "describe": {
+  "class": "Bm25",
+  "name": "bm25",
+  "params": {}
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {},
+ "means": {
+  "ndcg@10": 0.302484511917168,
+  "recall@10": 0.48083333333333333,
+  "recall@50": 0.685
+ },
+ "method": "bm25",
+ "n_queries": 200,
+ "name": "bm25",
+ "prediction": {
+  "commit": "161f3b7e1db761bead08f2200fa53f68b1e7805f",
+  "file": "bm25.md"
+ },
+ "repo": {
+  "commit": "ef9c0973ef87050df1802da28c558177a3562215",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "bm25.json",
+ "scores_sha256": "25e60875616f30828b5a5081a5d56a68450ccb882833396c67ea81a07707c390",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

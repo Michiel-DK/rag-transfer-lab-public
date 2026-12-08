@@ -1,0 +1,54 @@
+{
+ "corpus": "fiqa",
+ "created_utc": "2026-11-17T14:58:21+00:00",
+ "describe": {
+  "class": "Bm25",
+  "name": "bm25",
+  "params": {}
+ },
+ "eval": {
+  "ndcg_ks": [
+   10,
+   1000
+  ],
+  "recall_ks": [
+   10,
+   50,
+   100,
+   1000
+  ]
+ },
+ "exploratory": false,
+ "init_params": {},
+ "means": {
+  "ndcg@10": 0.15906254020182933,
+  "ndcg@1000": 0.23449083835618603,
+  "recall@10": 0.2037164096191874,
+  "recall@100": 0.3589928076039187,
+  "recall@1000": 0.590830988284692,
+  "recall@50": 0.30728484906725645
+ },
+ "method": "bm25",
+ "n_queries": 648,
+ "name": "bm25",
+ "prediction": {
+  "commit": "e8a67d337000cbbe02248c7936af2971feb0645c",
+  "file": "bm25.md"
+ },
+ "repo": {
+  "commit": "5375eb182e5ee38663961be88722130ebbb9b10c",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "bm25.json",
+ "scores_sha256": "00af4ae1c1c5ffb01ce3e9bf4bda23c54c00ac4a29aeec366998d03f0185d04b",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

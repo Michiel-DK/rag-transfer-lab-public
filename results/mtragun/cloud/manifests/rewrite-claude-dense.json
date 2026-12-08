@@ -1,0 +1,61 @@
+{
+ "corpus": "mtragun/cloud",
+ "created_utc": "2026-11-17T19:29:04+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "rewrite-claude-dense",
+  "params": {
+   "queries": "rewrite-claude",
+   "retriever": "dense",
+   "retriever_params": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2"
+   },
+   "rewrites_sha256": "3f180166983853db1b05e69c5b522426c56228e522bcc20bce03badf1a722aad"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "rewrite-claude",
+  "retriever": "dense",
+  "rewrites_sha256": "3f180166983853db1b05e69c5b522426c56228e522bcc20bce03badf1a722aad"
+ },
+ "means": {
+  "ndcg@10": 0.3185329842770782,
+  "recall@10": 0.38333333333333336,
+  "recall@5": 0.30439276485788114,
+  "recall@50": 0.5504337393872277
+ },
+ "method": "turns",
+ "n_queries": 86,
+ "name": "rewrite-claude-dense",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "rewrite-claude-dense.md"
+ },
+ "repo": {
+  "commit": "e10ba3c3e98d5226cae80140dc95fc340f97696c",
+  "dirty": true
+ },
+ "schema": 1,
+ "scores_file": "rewrite-claude-dense.json",
+ "scores_sha256": "ea0371ed62adbeb3aca24407b3277fcc32031491c2ce064a2d2872d71e240a85",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

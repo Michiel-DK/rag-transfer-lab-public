@@ -1,0 +1,52 @@
+{
+ "corpus": "wixqa/simulated",
+ "created_utc": "2026-11-17T17:10:19+00:00",
+ "describe": {
+  "class": "Dense",
+  "name": "dense",
+  "params": {
+   "model": "sentence-transformers/all-MiniLM-L6-v2"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "model": "sentence-transformers/all-MiniLM-L6-v2"
+ },
+ "means": {
+  "ndcg@10": 0.4353742349583553,
+  "recall@10": 0.6491666666666667,
+  "recall@50": 0.8758333333333332
+ },
+ "method": "dense",
+ "n_queries": 200,
+ "name": "dense",
+ "prediction": {
+  "commit": "161f3b7e1db761bead08f2200fa53f68b1e7805f",
+  "file": "dense.md"
+ },
+ "repo": {
+  "commit": "ef9c0973ef87050df1802da28c558177a3562215",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "dense.json",
+ "scores_sha256": "3e8ccc6e3508b4000e4889fd0c2bbcc258df8e9d42d31a5ec9e8f3490bfe0291",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

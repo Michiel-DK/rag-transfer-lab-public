@@ -1,0 +1,58 @@
+{
+ "corpus": "mtrag/govt",
+ "created_utc": "2026-11-17T18:22:40+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "history-bm25",
+  "params": {
+   "queries": "history",
+   "retriever": "bm25",
+   "retriever_params": {}
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "history",
+  "retriever": "bm25",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.24859640810272454,
+  "recall@10": 0.32723880597014926,
+  "recall@5": 0.2606550580431177,
+  "recall@50": 0.5055851693911396
+ },
+ "method": "turns",
+ "n_queries": 201,
+ "name": "history-bm25",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "history-bm25.md"
+ },
+ "repo": {
+  "commit": "e8db8d99e89dac40678c4adb9f8b35dc45d3fff0",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "history-bm25.json",
+ "scores_sha256": "ac7bc32fd5995eb6922adffcd79e0f92f38174197aede4558458eacaf120c389",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

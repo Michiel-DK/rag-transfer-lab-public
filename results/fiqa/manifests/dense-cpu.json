@@ -1,0 +1,58 @@
+{
+ "corpus": "fiqa",
+ "created_utc": "2026-11-18T20:57:22+00:00",
+ "describe": {
+  "class": "Dense",
+  "name": "dense-cpu",
+  "params": {
+   "model": "sentence-transformers/all-MiniLM-L6-v2"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10,
+   1000
+  ],
+  "recall_ks": [
+   10,
+   50,
+   100,
+   1000
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "model": "sentence-transformers/all-MiniLM-L6-v2"
+ },
+ "means": {
+  "ndcg@10": 0.3686713698407158,
+  "ndcg@1000": 0.47276295293506043,
+  "recall@10": 0.44130556086574607,
+  "recall@100": 0.7060569574458463,
+  "recall@1000": 0.9067161191003784,
+  "recall@50": 0.6306326689428541
+ },
+ "method": "dense",
+ "n_queries": 648,
+ "name": "dense-cpu",
+ "prediction": {
+  "commit": "436f0d16d22e098041f4398a467372a00ab711b6",
+  "file": "dense-cpu.md"
+ },
+ "repo": {
+  "commit": "436f0d16d22e098041f4398a467372a00ab711b6",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "dense-cpu.json",
+ "scores_sha256": "a04787212a414afcc0ea1ce13b74152030fcbbc56b59c71ca1cbaa94e38df10d",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

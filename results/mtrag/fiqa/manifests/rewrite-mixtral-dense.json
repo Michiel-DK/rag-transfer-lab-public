@@ -1,0 +1,60 @@
+{
+ "corpus": "mtrag/fiqa",
+ "created_utc": "2026-11-17T18:11:30+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "rewrite-mixtral-dense",
+  "params": {
+   "queries": "rewrite-mixtral",
+   "retriever": "dense",
+   "retriever_params": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2"
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "rewrite-mixtral",
+  "retriever": "dense",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.25795852444775635,
+  "recall@10": 0.3223412698412699,
+  "recall@5": 0.22951058201058203,
+  "recall@50": 0.5199470899470899
+ },
+ "method": "turns",
+ "n_queries": 180,
+ "name": "rewrite-mixtral-dense",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "rewrite-mixtral-dense.md"
+ },
+ "repo": {
+  "commit": "e8db8d99e89dac40678c4adb9f8b35dc45d3fff0",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "rewrite-mixtral-dense.json",
+ "scores_sha256": "3ba9581ef1fc528dbb3ffdda1ad8c2239b8e8b07318d13c6fafc1651e5fe7bbb",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

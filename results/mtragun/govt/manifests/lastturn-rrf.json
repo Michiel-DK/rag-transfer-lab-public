@@ -1,0 +1,66 @@
+{
+ "corpus": "mtragun/govt",
+ "created_utc": "2026-11-17T19:03:36+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "lastturn-rrf",
+  "params": {
+   "queries": "lastturn",
+   "retriever": "rrf",
+   "retriever_params": {
+    "depth": 1000,
+    "k": 60,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "parts": [
+     "dense",
+     "bm25"
+    ]
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "lastturn",
+  "retriever": "rrf",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.37138024206319004,
+  "recall@10": 0.4566666666666667,
+  "recall@5": 0.3636507936507936,
+  "recall@50": 0.6501587301587302
+ },
+ "method": "turns",
+ "n_queries": 105,
+ "name": "lastturn-rrf",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "lastturn-rrf.md"
+ },
+ "repo": {
+  "commit": "e10ba3c3e98d5226cae80140dc95fc340f97696c",
+  "dirty": true
+ },
+ "schema": 1,
+ "scores_file": "lastturn-rrf.json",
+ "scores_sha256": "d20c4cbf7b28c35cfe1fadb0d48002317c8a5f986e3e07b54ae4a4bf99984deb",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "corpus": "mtrag/fiqa-doc",
+ "created_utc": "2026-11-17T18:43:13+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "rewrite-claude-bm25",
+  "params": {
+   "queries": "rewrite-claude",
+   "retriever": "bm25",
+   "retriever_params": {},
+   "rewrites_sha256": "b05476b7f138dc6c2e689eace5b610952f25ddcd3b2d3bfe5aca3c5a7fbd3ecf"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "rewrite-claude",
+  "retriever": "bm25",
+  "rewrites_sha256": "b05476b7f138dc6c2e689eace5b610952f25ddcd3b2d3bfe5aca3c5a7fbd3ecf"
+ },
+ "means": {
+  "ndcg@10": 0.09229058278541533,
+  "recall@10": 0.12964285714285714,
+  "recall@5": 0.08453703703703704,
+  "recall@50": 0.25932539682539685
+ },
+ "method": "turns",
+ "n_queries": 180,
+ "name": "rewrite-claude-bm25",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "rewrite-claude-bm25.md"
+ },
+ "repo": {
+  "commit": "3f8a70038419a0ddf970af636a6276d1f4f7b549",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "rewrite-claude-bm25.json",
+ "scores_sha256": "7ef85d12293c3bdfbbad366ea850d9afe2b17b4d193fb3c4c432f42758fcff3c",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

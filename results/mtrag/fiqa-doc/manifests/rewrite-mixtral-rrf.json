@@ -1,0 +1,66 @@
+{
+ "corpus": "mtrag/fiqa-doc",
+ "created_utc": "2026-11-17T18:32:57+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "rewrite-mixtral-rrf",
+  "params": {
+   "queries": "rewrite-mixtral",
+   "retriever": "rrf",
+   "retriever_params": {
+    "depth": 1000,
+    "k": 60,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "parts": [
+     "dense",
+     "bm25"
+    ]
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "rewrite-mixtral",
+  "retriever": "rrf",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.2138509609461255,
+  "recall@10": 0.27239417989417986,
+  "recall@5": 0.189973544973545,
+  "recall@50": 0.500568783068783
+ },
+ "method": "turns",
+ "n_queries": 180,
+ "name": "rewrite-mixtral-rrf",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "rewrite-mixtral-rrf.md"
+ },
+ "repo": {
+  "commit": "e8db8d99e89dac40678c4adb9f8b35dc45d3fff0",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "rewrite-mixtral-rrf.json",
+ "scores_sha256": "90ac893a31463bb52c0fe103db71daa0cdddf5f38e38bb0d670522ad5e432120",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

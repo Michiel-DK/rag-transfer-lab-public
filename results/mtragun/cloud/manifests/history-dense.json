@@ -1,0 +1,60 @@
+{
+ "corpus": "mtragun/cloud",
+ "created_utc": "2026-11-17T19:19:35+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "history-dense",
+  "params": {
+   "queries": "history",
+   "retriever": "dense",
+   "retriever_params": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2"
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "history",
+  "retriever": "dense",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.20293246405850157,
+  "recall@10": 0.2704595791805094,
+  "recall@5": 0.1756921373200443,
+  "recall@50": 0.4740125507567368
+ },
+ "method": "turns",
+ "n_queries": 86,
+ "name": "history-dense",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "history-dense.md"
+ },
+ "repo": {
+  "commit": "e10ba3c3e98d5226cae80140dc95fc340f97696c",
+  "dirty": true
+ },
+ "schema": 1,
+ "scores_file": "history-dense.json",
+ "scores_sha256": "8903285b37eb71fe4652e0deefcb89d28e1077f36a481362dca9f3b59bf588cb",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

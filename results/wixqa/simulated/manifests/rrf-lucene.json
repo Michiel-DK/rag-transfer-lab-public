@@ -1,0 +1,61 @@
+{
+ "corpus": "wixqa/simulated",
+ "created_utc": "2026-12-06T16:28:24+00:00",
+ "describe": {
+  "class": "Rrf",
+  "name": "rrf-lucene",
+  "params": {
+   "depth": 1000,
+   "k": 60,
+   "model": "sentence-transformers/all-MiniLM-L6-v2",
+   "parts": [
+    "dense",
+    "bm25-lucene"
+   ]
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "depth": 1000,
+  "k": 60,
+  "lexical": "bm25-lucene",
+  "model": "sentence-transformers/all-MiniLM-L6-v2"
+ },
+ "means": {
+  "ndcg@10": 0.49115032692825594,
+  "recall@10": 0.7283333333333333,
+  "recall@50": 0.9208333333333333
+ },
+ "method": "rrf-lucene",
+ "n_queries": 200,
+ "name": "rrf-lucene",
+ "prediction": {
+  "commit": "b31f2f721a57bf715b791b740c793f9299c63fef",
+  "file": "rrf-lucene.md"
+ },
+ "repo": {
+  "commit": "b31f2f721a57bf715b791b740c793f9299c63fef",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "rrf-lucene.json",
+ "scores_sha256": "bc6dd4688f60c7ccd00e5325f2fcaf719868f5ff1ff86455fe8b633a790aa75c",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

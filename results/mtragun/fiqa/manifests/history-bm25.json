@@ -1,0 +1,58 @@
+{
+ "corpus": "mtragun/fiqa",
+ "created_utc": "2026-11-17T18:58:10+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "history-bm25",
+  "params": {
+   "queries": "history",
+   "retriever": "bm25",
+   "retriever_params": {}
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "history",
+  "retriever": "bm25",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.13868486791738033,
+  "recall@10": 0.18606321839080459,
+  "recall@5": 0.11853448275862069,
+  "recall@50": 0.2570402298850575
+ },
+ "method": "turns",
+ "n_queries": 58,
+ "name": "history-bm25",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "history-bm25.md"
+ },
+ "repo": {
+  "commit": "67c40d625a4780f38ef239e6514962430ca1d929",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "history-bm25.json",
+ "scores_sha256": "61dfd5730b3369613d7404f5112f5bfa92f36041042ce1ce5eff1d0898d9d1ad",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

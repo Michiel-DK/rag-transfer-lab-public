@@ -1,0 +1,66 @@
+{
+ "corpus": "fiqa",
+ "created_utc": "2026-11-18T20:59:29+00:00",
+ "describe": {
+  "class": "Rrf",
+  "name": "rrf-cpu",
+  "params": {
+   "depth": 1000,
+   "k": 60,
+   "model": "sentence-transformers/all-MiniLM-L6-v2",
+   "parts": [
+    "dense",
+    "bm25"
+   ]
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10,
+   1000
+  ],
+  "recall_ks": [
+   10,
+   50,
+   100,
+   1000
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "depth": 1000,
+  "k": 60,
+  "model": "sentence-transformers/all-MiniLM-L6-v2"
+ },
+ "means": {
+  "ndcg@10": 0.28869877700163854,
+  "ndcg@1000": 0.41187122217635735,
+  "recall@10": 0.3602034196941604,
+  "recall@100": 0.6865187624446883,
+  "recall@1000": 0.8932038469075506,
+  "recall@50": 0.6127577112530816
+ },
+ "method": "rrf",
+ "n_queries": 648,
+ "name": "rrf-cpu",
+ "prediction": {
+  "commit": "436f0d16d22e098041f4398a467372a00ab711b6",
+  "file": "rrf-cpu.md"
+ },
+ "repo": {
+  "commit": "436f0d16d22e098041f4398a467372a00ab711b6",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "rrf-cpu.json",
+ "scores_sha256": "51d5a0c8134aa93852f3d4532fca1cc3c23468cf31e310cb0110591241e32afb",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

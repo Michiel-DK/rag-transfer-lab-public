@@ -1,0 +1,58 @@
+{
+ "corpus": "mtrag/cloud",
+ "created_utc": "2026-11-17T18:49:44+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "history-bm25",
+  "params": {
+   "queries": "history",
+   "retriever": "bm25",
+   "retriever_params": {}
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "history",
+  "retriever": "bm25",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.1545618147549321,
+  "recall@10": 0.20680091185410332,
+  "recall@5": 0.14554204660587639,
+  "recall@50": 0.3542299898682877
+ },
+ "method": "turns",
+ "n_queries": 188,
+ "name": "history-bm25",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "history-bm25.md"
+ },
+ "repo": {
+  "commit": "3f8a70038419a0ddf970af636a6276d1f4f7b549",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "history-bm25.json",
+ "scores_sha256": "e74b8b5d6493bcfeac1f7f66c77455903a2e83838921546dc09de0cc269d05c3",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

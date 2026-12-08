@@ -1,0 +1,58 @@
+{
+ "corpus": "wixqa/expertwritten",
+ "created_utc": "2026-12-04T18:33:44+00:00",
+ "describe": {
+  "class": "Bm25Tuned",
+  "name": "bm25-stem",
+  "params": {
+   "b": 0.4,
+   "epsilon": 0.25,
+   "k1": 0.9,
+   "tokenizer": "lucene"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "b": 0.4,
+  "epsilon": 0.25,
+  "k1": 0.9,
+  "tokenizer": "lucene"
+ },
+ "means": {
+  "ndcg@10": 0.3407142804151321,
+  "recall@10": 0.48916666666666664,
+  "recall@50": 0.6983333333333333
+ },
+ "method": "bm25-stem",
+ "n_queries": 200,
+ "name": "bm25-stem",
+ "prediction": {
+  "commit": "bfc36b302384398ce61c7572b52c081a4aaa9a1a",
+  "file": "bm25-stem.md"
+ },
+ "repo": {
+  "commit": "bfc36b302384398ce61c7572b52c081a4aaa9a1a",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "bm25-stem.json",
+ "scores_sha256": "cc11740f313ff6b3505e2873fe6a750c1035b97ab58a67730238510d94950b77",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

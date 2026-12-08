@@ -1,0 +1,58 @@
+{
+ "corpus": "wixqa/expertwritten",
+ "created_utc": "2026-12-06T16:27:48+00:00",
+ "describe": {
+  "class": "Bm25Tuned",
+  "name": "bm25-lucene",
+  "params": {
+   "b": 0.75,
+   "epsilon": 0.25,
+   "k1": 1.5,
+   "tokenizer": "lucene"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "b": 0.75,
+  "epsilon": 0.25,
+  "k1": 1.5,
+  "tokenizer": "lucene"
+ },
+ "means": {
+  "ndcg@10": 0.39343889765345286,
+  "recall@10": 0.5791666666666666,
+  "recall@50": 0.77
+ },
+ "method": "bm25-lucene",
+ "n_queries": 200,
+ "name": "bm25-lucene",
+ "prediction": {
+  "commit": "b31f2f721a57bf715b791b740c793f9299c63fef",
+  "file": "bm25-lucene.md"
+ },
+ "repo": {
+  "commit": "b31f2f721a57bf715b791b740c793f9299c63fef",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "bm25-lucene.json",
+ "scores_sha256": "5c48f847ef1a3ce53ec51ac60644f1a68116408e459b4126881248bab3cc522f",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

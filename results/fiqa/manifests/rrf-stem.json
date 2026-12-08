@@ -1,0 +1,67 @@
+{
+ "corpus": "fiqa",
+ "created_utc": "2026-12-03T19:09:35+00:00",
+ "describe": {
+  "class": "Rrf",
+  "name": "rrf-stem",
+  "params": {
+   "depth": 1000,
+   "k": 60,
+   "model": "sentence-transformers/all-MiniLM-L6-v2",
+   "parts": [
+    "dense",
+    "bm25-stem"
+   ]
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10,
+   1000
+  ],
+  "recall_ks": [
+   10,
+   50,
+   100,
+   1000
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "depth": 1000,
+  "k": 60,
+  "lexical": "bm25-stem",
+  "model": "sentence-transformers/all-MiniLM-L6-v2"
+ },
+ "means": {
+  "ndcg@10": 0.36715284250097374,
+  "ndcg@1000": 0.47366272502460727,
+  "recall@10": 0.4397339371876409,
+  "recall@100": 0.7117772445318742,
+  "recall@1000": 0.9024318745383559,
+  "recall@50": 0.6475540320447728
+ },
+ "method": "rrf-stem",
+ "n_queries": 648,
+ "name": "rrf-stem",
+ "prediction": {
+  "commit": "0f0a9061bb2b75873b25cadc8a9f5ae7c7ba4cc9",
+  "file": "rrf-stem.md"
+ },
+ "repo": {
+  "commit": "5e956a59b387bf96ee8a738977cfd9b422bbeb0b",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "rrf-stem.json",
+ "scores_sha256": "9465be5a4c10760fd9795ec9ad260b1764323968dd677e1daaaf21e771975619",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

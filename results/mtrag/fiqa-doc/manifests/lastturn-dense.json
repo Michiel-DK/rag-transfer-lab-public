@@ -1,0 +1,60 @@
+{
+ "corpus": "mtrag/fiqa-doc",
+ "created_utc": "2026-11-17T18:30:36+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "lastturn-dense",
+  "params": {
+   "queries": "lastturn",
+   "retriever": "dense",
+   "retriever_params": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2"
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "lastturn",
+  "retriever": "dense",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.20469440442642867,
+  "recall@10": 0.2621825396825397,
+  "recall@5": 0.1962962962962963,
+  "recall@50": 0.433478835978836
+ },
+ "method": "turns",
+ "n_queries": 180,
+ "name": "lastturn-dense",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "lastturn-dense.md"
+ },
+ "repo": {
+  "commit": "e8db8d99e89dac40678c4adb9f8b35dc45d3fff0",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "lastturn-dense.json",
+ "scores_sha256": "73585fc88544c245fde1f01ba4e75c7018d565397594b02bf9e7d5f1234a8c0b",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

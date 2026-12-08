@@ -1,0 +1,60 @@
+{
+ "corpus": "mtrag/fiqa",
+ "created_utc": "2026-11-17T18:12:47+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "questions-dense",
+  "params": {
+   "queries": "questions",
+   "retriever": "dense",
+   "retriever_params": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2"
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "questions",
+  "retriever": "dense",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.1450547036921064,
+  "recall@10": 0.19375661375661374,
+  "recall@5": 0.15208994708994708,
+  "recall@50": 0.3108862433862434
+ },
+ "method": "turns",
+ "n_queries": 180,
+ "name": "questions-dense",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "questions-dense.md"
+ },
+ "repo": {
+  "commit": "e8db8d99e89dac40678c4adb9f8b35dc45d3fff0",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "questions-dense.json",
+ "scores_sha256": "cf2c99dfcb39dc97e2126597d90d02cbd4c4050983c7cb740ee48159c7f39acd",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "corpus": "mtragun/fiqa",
+ "created_utc": "2026-11-17T18:56:00+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "history-dense",
+  "params": {
+   "queries": "history",
+   "retriever": "dense",
+   "retriever_params": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2"
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "history",
+  "retriever": "dense",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.15654284230903692,
+  "recall@10": 0.20316091954022988,
+  "recall@5": 0.16810344827586207,
+  "recall@50": 0.3646551724137931
+ },
+ "method": "turns",
+ "n_queries": 58,
+ "name": "history-dense",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "history-dense.md"
+ },
+ "repo": {
+  "commit": "67c40d625a4780f38ef239e6514962430ca1d929",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "history-dense.json",
+ "scores_sha256": "e854f84ab25a6e0e31c932d07f83a480624644ff9fa954bd53bfc44d2e158a4a",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

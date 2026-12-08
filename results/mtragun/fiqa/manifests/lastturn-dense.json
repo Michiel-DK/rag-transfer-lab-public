@@ -1,0 +1,60 @@
+{
+ "corpus": "mtragun/fiqa",
+ "created_utc": "2026-11-17T18:54:01+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "lastturn-dense",
+  "params": {
+   "queries": "lastturn",
+   "retriever": "dense",
+   "retriever_params": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2"
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "lastturn",
+  "retriever": "dense",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.19889863262752722,
+  "recall@10": 0.22270114942528735,
+  "recall@5": 0.16235632183908044,
+  "recall@50": 0.4790229885057471
+ },
+ "method": "turns",
+ "n_queries": 58,
+ "name": "lastturn-dense",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "lastturn-dense.md"
+ },
+ "repo": {
+  "commit": "67c40d625a4780f38ef239e6514962430ca1d929",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "lastturn-dense.json",
+ "scores_sha256": "3c3cadd939212d35698b238db9e19e0a3a210f5b9329d599fdc1c5e6d4f3818e",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

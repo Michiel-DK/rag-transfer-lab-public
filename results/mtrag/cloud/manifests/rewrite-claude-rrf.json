@@ -1,0 +1,67 @@
+{
+ "corpus": "mtrag/cloud",
+ "created_utc": "2026-11-17T18:42:27+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "rewrite-claude-rrf",
+  "params": {
+   "queries": "rewrite-claude",
+   "retriever": "rrf",
+   "retriever_params": {
+    "depth": 1000,
+    "k": 60,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "parts": [
+     "dense",
+     "bm25"
+    ]
+   },
+   "rewrites_sha256": "b05476b7f138dc6c2e689eace5b610952f25ddcd3b2d3bfe5aca3c5a7fbd3ecf"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "rewrite-claude",
+  "retriever": "rrf",
+  "rewrites_sha256": "b05476b7f138dc6c2e689eace5b610952f25ddcd3b2d3bfe5aca3c5a7fbd3ecf"
+ },
+ "means": {
+  "ndcg@10": 0.30393886690428457,
+  "recall@10": 0.37798885511651464,
+  "recall@5": 0.3051165146909828,
+  "recall@50": 0.5789007092198581
+ },
+ "method": "turns",
+ "n_queries": 188,
+ "name": "rewrite-claude-rrf",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "rewrite-claude-rrf.md"
+ },
+ "repo": {
+  "commit": "3f8a70038419a0ddf970af636a6276d1f4f7b549",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "rewrite-claude-rrf.json",
+ "scores_sha256": "8ef0f8b91ab6f9f1a0486cb45cb8f85b33279f0a4adbf18e948b7670640af5bd",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

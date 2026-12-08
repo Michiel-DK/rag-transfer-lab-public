@@ -1,0 +1,58 @@
+{
+ "corpus": "mtrag/fiqa",
+ "created_utc": "2026-11-17T18:14:39+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "questions-bm25",
+  "params": {
+   "queries": "questions",
+   "retriever": "bm25",
+   "retriever_params": {}
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "questions",
+  "retriever": "bm25",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.051772499087356504,
+  "recall@10": 0.07107142857142858,
+  "recall@5": 0.041534391534391535,
+  "recall@50": 0.15708994708994709
+ },
+ "method": "turns",
+ "n_queries": 180,
+ "name": "questions-bm25",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "questions-bm25.md"
+ },
+ "repo": {
+  "commit": "e8db8d99e89dac40678c4adb9f8b35dc45d3fff0",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "questions-bm25.json",
+ "scores_sha256": "c453e32b01feb093bd1e98dc185fcfb86d7ab03764f9ca6d24d7a757f64ea964",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

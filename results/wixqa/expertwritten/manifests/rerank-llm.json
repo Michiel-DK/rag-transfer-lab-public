@@ -1,0 +1,57 @@
+{
+ "corpus": "wixqa/expertwritten",
+ "created_utc": "2026-11-17T17:20:18+00:00",
+ "describe": {
+  "class": "LlmRerank",
+  "name": "rerank-llm",
+  "params": {
+   "grades": "llm_grades",
+   "judge": "ClaudeCLIJudge(opus)",
+   "pool": "dense_pool",
+   "pool_size": 50
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "grades": "llm_grades",
+  "pool": "dense_pool",
+  "pool_size": 50
+ },
+ "means": {
+  "ndcg@10": 0.7485901881978626,
+  "recall@10": 0.87,
+  "recall@50": 0.8975
+ },
+ "method": "rerank-llm",
+ "n_queries": 200,
+ "name": "rerank-llm",
+ "prediction": {
+  "commit": "161f3b7e1db761bead08f2200fa53f68b1e7805f",
+  "file": "rerank-llm.md"
+ },
+ "repo": {
+  "commit": "8abc4229d7ebe4c457d4a9cfdfa37708ec7d70e0",
+  "dirty": true
+ },
+ "schema": 1,
+ "scores_file": "rerank-llm.json",
+ "scores_sha256": "1c4e37f560807e854b11d2efe8bad533b07286641f9d409bb045822a43a33135",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

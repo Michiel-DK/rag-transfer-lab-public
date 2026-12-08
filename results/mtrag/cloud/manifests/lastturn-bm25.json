@@ -1,0 +1,58 @@
+{
+ "corpus": "mtrag/cloud",
+ "created_utc": "2026-11-17T18:34:26+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "lastturn-bm25",
+  "params": {
+   "queries": "lastturn",
+   "retriever": "bm25",
+   "retriever_params": {}
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "lastturn",
+  "retriever": "bm25",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.14019610807223798,
+  "recall@10": 0.17581053698074975,
+  "recall@5": 0.1448581560283688,
+  "recall@50": 0.33095238095238094
+ },
+ "method": "turns",
+ "n_queries": 188,
+ "name": "lastturn-bm25",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "lastturn-bm25.md"
+ },
+ "repo": {
+  "commit": "e8db8d99e89dac40678c4adb9f8b35dc45d3fff0",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "lastturn-bm25.json",
+ "scores_sha256": "4c54d451a9cb025faf793f0934be1c1ddc43ed59f18c5fda44dda8265fddf99d",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "corpus": "mtrag/govt",
+ "created_utc": "2026-11-17T18:28:36+00:00",
+ "describe": {
+  "class": "Turns",
+  "name": "history-rrf",
+  "params": {
+   "queries": "history",
+   "retriever": "rrf",
+   "retriever_params": {
+    "depth": 1000,
+    "k": 60,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "parts": [
+     "dense",
+     "bm25"
+    ]
+   }
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10
+  ],
+  "recall_ks": [
+   5,
+   10,
+   50
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "queries": "history",
+  "retriever": "rrf",
+  "rewrites_sha256": ""
+ },
+ "means": {
+  "ndcg@10": 0.2670635889756939,
+  "recall@10": 0.3618159203980099,
+  "recall@5": 0.24904643449419567,
+  "recall@50": 0.5830944483929559
+ },
+ "method": "turns",
+ "n_queries": 201,
+ "name": "history-rrf",
+ "prediction": {
+  "commit": "e1504aedb109f1ca4c00b3ee4c2a8f5c4a8c01d7",
+  "file": "history-rrf.md"
+ },
+ "repo": {
+  "commit": "e8db8d99e89dac40678c4adb9f8b35dc45d3fff0",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "history-rrf.json",
+ "scores_sha256": "64985f0d8f5fdba97127f8f1b7bd94549bf4b8c61a37226f69052d86cefb9bf5",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}

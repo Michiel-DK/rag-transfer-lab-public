@@ -1,0 +1,64 @@
+{
+ "corpus": "fiqa",
+ "created_utc": "2026-12-03T19:07:23+00:00",
+ "describe": {
+  "class": "Bm25Tuned",
+  "name": "bm25-params",
+  "params": {
+   "b": 0.4,
+   "epsilon": 0.25,
+   "k1": 0.9,
+   "tokenizer": "split"
+  }
+ },
+ "eval": {
+  "ndcg_ks": [
+   10,
+   1000
+  ],
+  "recall_ks": [
+   10,
+   50,
+   100,
+   1000
+  ]
+ },
+ "exploratory": false,
+ "init_params": {
+  "b": 0.4,
+  "epsilon": 0.25,
+  "k1": 0.9,
+  "tokenizer": "split"
+ },
+ "means": {
+  "ndcg@10": 0.16109611805321847,
+  "ndcg@1000": 0.2348538294758302,
+  "recall@10": 0.1992129141434697,
+  "recall@100": 0.35372694863435605,
+  "recall@1000": 0.5768189158235454,
+  "recall@50": 0.2981866855709448
+ },
+ "method": "bm25-params",
+ "n_queries": 648,
+ "name": "bm25-params",
+ "prediction": {
+  "commit": "0f0a9061bb2b75873b25cadc8a9f5ae7c7ba4cc9",
+  "file": "bm25-params.md"
+ },
+ "repo": {
+  "commit": "aec71d4529b9463467cab346a369b3460b31aa67",
+  "dirty": false
+ },
+ "schema": 1,
+ "scores_file": "bm25-params.json",
+ "scores_sha256": "ab2a61800a2804e8083f55d4e3ac7eb8fff6c99fe3d33a4d24eb3dd1f2d4c62c",
+ "versions": {
+  "datasets": null,
+  "numpy": "2.5.5",
+  "python": "3.12.10",
+  "ragexp": "0.1.0",
+  "rank-bm25": "0.2.2",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.14.1"
+ }
+}
