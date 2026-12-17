@@ -1,4 +1,4 @@
-# rag-transfer-lab
+# rag-transfer-lab-public
 
 Do the retrieval findings of [rag-retrieval-lab](https://github.com/Michiel-DK/rag-retrieval-lab) (NFCorpus) hold on
 other corpora? This lab runs the same methods and the same ruler on second corpora, and commits each prediction before
@@ -15,16 +15,46 @@ Corpora:
   conversations: last turn, all questions, full history, and the released Mixtral rewrite against a Claude Haiku 5.5
   rewrite. **MTRAG-UN** (`mtragun/<domain>`) is a held-out set, run once with the arms frozen.
 
+## What transferred (November 2026)
+
+Each NFCorpus finding of rag-retrieval-lab, run again here. Δ is nDCG@10 against dense alone, with its 95% CI. FiQA has
+648 queries, WixQA ExpertWritten 200.
+
+| NFCorpus finding | FiQA | WixQA ExpertWritten | verdict |
+|---|---|---|---|
+| Untuned BM25 loses to dense (−0.049) | −0.2096, CI [−0.2371, −0.1818] | −0.1350, CI [−0.1926, −0.0745] | transfers, larger on both |
+| RRF of dense and the untuned BM25 ties dense (a null) | −0.0800, CI [−0.1034, −0.0572]: a loss | +0.0439, CI [−0.0048, +0.0934]: a null | does not transfer as it stood: the verdict depends on the BM25 (December results below) |
+| An LLM rerank of the dense top-50 lifts nDCG@10 (+0.089) | +0.1454, CI [+0.1108, +0.1810], on a seeded 200 queries | +0.2372, CI [+0.1973, +0.2791] | transfers, larger on both |
+| recall@50 cannot move under a rerank | largest per-query change 0.0 (200 queries) | 0.0 (200 queries) | held, by construction |
+| HyDE lifts dense (+0.0442) | +0.0351, CI [+0.0218, +0.0491] | not run | transfers on FiQA |
+
+MTRAG asks a question NFCorpus cannot: what happens on follow-up turns (569 tasks, dense, nDCG@10).
+
+- Follow-up turns score 0.2057 below first turns (CI [+0.1170, +0.2934]; different questions, so not a paired Δ).
+- A Claude Haiku 5.5 rewrite of the last turn recovers +0.0891 on those turns (CI [+0.0668, +0.1112], 495 tasks). It
+  beats the released Mixtral rewrite by +0.0302 (CI [+0.0111, +0.0492]).
+- Sending the full history instead lowers dense by −0.0315 (CI [−0.0597, −0.0031]).
+- On the held-out MTRAG-UN set (249 tasks) the rewrite gains +0.1030 (CI [+0.0717, +0.1362]). The history arm keeps
+  its sign but is not shown there (−0.0158, CI [−0.0640, +0.0325]).
+
+Each row, with its prediction as committed, is in [`LESSONS.md`](LESSONS.md) (`fiqa-baselines`, `fiqa-hyde`,
+`wixqa-baselines`, `mtrag-turns`).
+
 ## Newest results (December 2026)
 
-- **FiQA, keyword search tuned.** A stemmed BM25 (Lucene's 33 stop words, Porter stemmer, k1 0.9, b 0.4) lands within
-  the CI of Bruch et al.'s published Lex row (NDCG@1000 0.3282 against their 0.315). With it, RRF of dense and BM25 ties
-  dense alone (Δ nDCG@10 −0.0015, CI [−0.0207, +0.0173]). The earlier RRF loss on FiQA came from the untuned BM25.
-- **WixQA, stemming hurt.** The same stemmed BM25 scored below the untuned one (Δ nDCG@10 −0.0357, CI [−0.0761,
-  +0.0041]). The pre-registered kill fired, so its hybrid was not run.
+- **FiQA, keyword search tuned.** A stemmed BM25 (Lucene's 33 stop words, Porter stemmer, k1 0.9, b 0.4) scores
+  NDCG@1000 0.3282, CI [0.3070, 0.3498]. Bruch et al.'s published Lex row, 0.315, lies inside our CI. With it, RRF of
+  dense and BM25 ties dense alone (Δ nDCG@10 −0.0015, CI [−0.0207, +0.0173]). The earlier RRF loss on FiQA came from
+  the untuned BM25.
+- **WixQA, the FiQA-tuned BM25 scored lower.** The same stemmed BM25 at k1 0.9, b 0.4 came out below the untuned one
+  (Δ nDCG@10 −0.0357, CI [−0.0761, +0.0041], which includes 0). The loss is the parameters, not the stemmer: k1 0.9,
+  b 0.4 on the untuned tokens cost −0.0593, CI [−0.0873, −0.0326], and the stemmer on top of them added +0.0236,
+  CI [−0.0104, +0.0574]. The pre-registered kill fired, so its hybrid was not run.
 - **WixQA, hybrid wins.** With Lucene-style tokens at the default parameters (k1 1.5, b 0.75), RRF beats dense alone:
   nDCG@10 0.5626 against 0.5114, Δ +0.0512, CI [+0.0075, +0.0957]. The gain sits in the 52 queries with two or more
-  relevant articles; on the 148 single-article queries no gain is shown.
+  relevant articles; on the 148 single-article queries no gain is shown. It is not shown that the Lucene-style BM25
+  is what made the hybrid work: the hybrid with the untuned BM25 already stood at +0.0439 over dense (CI [−0.0048,
+  +0.0934]), and the difference between the two hybrids is +0.0073, CI [−0.0269, +0.0413].
 
 Each row, with its prediction as committed, is in [`LESSONS.md`](LESSONS.md) (`fiqa-stemmed-bm25`,
 `wixqa-stemmed-bm25`, `wixqa-hybrid-lucene`).
